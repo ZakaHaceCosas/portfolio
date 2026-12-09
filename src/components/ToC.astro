@@ -1,33 +1,23 @@
 ---
 interface Props {
-  chapters: {
-    depth: number;
-    titleES: string;
-    hrefES: string;
-    titleEN: string;
-    hrefEN: string;
-  }[];
+    chapters: {
+        depth: number;
+        title: string;
+        href: string;
+    }[];
 }
 
 const { chapters } = Astro.props;
 ---
 
 <div class="toc1">
-  <h2>
-      <esp>Tabla de Contenidos</esp>
-      <eng>Table of Contents</eng>
-  </h2>
-    {
-      chapters.map((chapter: Props["chapters"][number]) => (
-      <div>
-          <esp>
-              <a style={{ marginLeft: `${(chapter.depth - 1) * 2}em` }} href={`#${chapter.hrefES}`}>{chapter.titleES}</a>
-          </esp>
-          <eng>
-              <a style={{ marginLeft: `${(chapter.depth - 1) * 2}em` }} href={`#${chapter.hrefEN}`}>{chapter.titleEN}</a>
-          </eng>
-          <br />
-      </div>
-      ))
-    }
+    <h2>Table of Contents</h2>
+    {chapters.map((chapter: Props["chapters"][number]) => (
+        <div>
+            <a style={{ marginLeft: `${(chapter.depth - 1) * 2}em` }} href={`#${chapter.href}`}>
+                {chapter.title}
+            </a>
+            <br />
+        </div>
+    ))}
 </div>

@@ -1,43 +1,23 @@
 ---
 import "../css/main.css";
-import { Icon } from "astro-icon/components";
+import "../styles/global.css";
 ---
 
 <!doctype html>
 <html>
-    <body
-        ><div class="langSelector animation">
-            <a hreflang="es" id="setLangEs" class="lang">
-                <Icon name="what-is-stable-politics" width={20} height={20} />
-                <code>ESPAÑOL <esp>*</esp></code>
-            </a>
-            <hr />
-            <a hreflang="en" id="setLangEn" class="lang">
-                <Icon name="what-is-a-kilometer" width={20} height={20} />
-                <code>ENGLISH <eng>*</eng></code>
-            </a>
-        </div>
+    <body>
         <slot />
         <a href="https://buymeacoffee.com/zakahacecosas" target="_blank" rel="noopener noreferrer">
-            <button class="votes">
-                <esp>¡Apoya mi trabajo!</esp>
-                <eng>Support my work!</eng>
-            </button>
+            <button class="votes">Support my work!</button>
         </a>
         <footer>
-            <p>&copy; Zakaria B. <eng>("ZakaHaceCosas")</eng><esp>(«ZakaHaceCosas»)</esp>, 2021-2026</p>
+            <p>&copy; Zakaria B. («ZakaHaceCosas»), 2021-2026</p>
             <p class="disclaimer">
-                <esp>
-                    Todos los derechos reservados. Mi logo personal, los logos de mis proyectos, y mis demás diseños
-                    están hechos por mí y protegidos por derechos de autor.<br />Nota: Algunos de los logos aquí
-                    mostrados NO SON MÍOS y
-                    <b>están protegidos por DERECHOS DE AUTOR</b>. No los uses sin consentimiento del autor.
-                </esp>
-                <eng>
-                    All rights reserved. My logo, my projects' logos, and my other designs are made by myself and
-                    protected by copyright laws.<br />Note: some of the logos shown here are NOT MINE and
-                    <b>are COPYRIGHTED</b>. Do not use them without author's consent.
-                </eng>
+                All rights reserved. My logo, my projects' logos, and my other designs are made by
+                myself and protected by copyright laws.
+                <br />
+                Note: some of the logos shown here are NOT MINE and
+                <b>are COPYRIGHTED</b>. Do not use them without author's consent.
             </p>
         </footer>
     </body>

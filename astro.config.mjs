@@ -3,6 +3,8 @@ import { defineConfig, fontProviders } from "astro/config";
 import icon from "astro-icon";
 import cloudflareAdapter from "@astrojs/cloudflare";
 
+import tailwindcss from "@tailwindcss/vite";
+
 // https://astro.build/config
 export default defineConfig({
     site: "https://me.zhc.es/",
@@ -21,6 +23,11 @@ export default defineConfig({
         optimizeDeps: {
             include: ["astro/assets/services/noop", "astro/logger/json"],
         },
+
+        plugins: [tailwindcss()],
+    },
+    redirects: {
+        "/projects/": "/#projects",
     },
     adapter: cloudflareAdapter({
         prerenderEnvironment: "node",
