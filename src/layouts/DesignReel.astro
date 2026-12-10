@@ -1,0 +1,50 @@
+---
+import HeadProvider from "../components/HeadProvider.astro";
+import ToC from "../components/ToC.astro";
+import Layout from "./Layout.astro";
+
+interface Props {
+    frontmatter: Record<"title" | "description" | "color" | "id", string> & {
+        chapters: {
+            depth: number;
+            title: string;
+            href: string;
+        }[];
+    };
+}
+
+const { frontmatter }: Props = Astro.props;
+---
+
+<HeadProvider
+    title={frontmatter.title}
+    description={frontmatter.description}
+    color={frontmatter.color}
+/>
+
+<Layout>
+    <h1 class="animation">
+        <span style="font-weight: 400;">
+            <a href="/">Zaka</a> &gt;
+        </span>
+        <span style="font-weight: 400;">
+            <a href="/designs">Design showcases</a>
+        </span>
+        &gt; {frontmatter.title}
+    </h1>
+    <div style="display: flex; flex-direction: row; gap: 12px;">
+        <ToC chapters={frontmatter.chapters} />
+        <div style="display: flex; flex-direction: column; gap: 12px; ">
+            <div style="display: flex; flex-direction: row; gap: 12px; ">
+                <p class="animation">
+                    <em style="font-size: xx-large">{frontmatter.description}</em>
+                    <br />
+                    &mdash; Design showcase
+                </p>
+            </div>
+            <div style="max-width:1500px;" class="blogsite">
+                <slot />
+            </div>
+        </div>
+    </div>
+</Layout>

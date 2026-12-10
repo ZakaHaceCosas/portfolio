@@ -45,6 +45,10 @@ import HeadProvider from "../components/HeadProvider.astro";
         experience. This website itself also counts, it’s hand made with Astro and hate towards CSS
         :)
     </p>
+    <div class="animation -mt-4! py-1 px-2 bg-amber-200 text-sm">
+        This site is being (re)worked on. I am aware some things look wrong, are wrong or don’t
+        work. It shouldn’t be too bad to browse the site.
+    </div>
 
     <div class="flex flex-row gap-2 items-baseline">
         <div class="flex h-4 items-stretch animation">
@@ -87,20 +91,61 @@ import HeadProvider from "../components/HeadProvider.astro";
 
         <h2 class="text-2xl animation">Things I’ve worked on</h2>
     </div>
-    <h3 class="animation mb-4 -mt-2! text-xl">Full-scale projects:</h3>
+    <h3 class="animation -mt-2! text-xl">Full-scale projects:</h3>
+    <p class="mb-4 -mt-4! animation">
+        Coding projects I’ve been part of that I’ve put much work into. Click any to read a write-up
+    </p>
     <div class="flex flex-row gap-6 pl-1.5! -mt-4! w-full">
         <div class="w-1 bg-black animation" />
         <div class="w-full flex flex-col md:flex-row gap-4">
             <Showcase
                 id="sokora"
+                tier="projects"
                 label="Sokora, the multipurpose Discord bot"
                 desc="A free, complete and intuitive bot; based on discord.js."
             />
             <Showcase
                 id="kantra"
+                tier="projects"
                 label="Kantra, the accesses control software"
                 desc="A self-host-first, web-based Access Control System for education institutions."
             />
+        </div>
+    </div>
+    <h3 class="animation -mt-2! text-xl" id="designs">
+        Design works:
+    </h3>
+    <p class="-mt-4!">
+        Some were for real projects, others simply exist to demonstrate skill. Click any to see
+    </p>
+    <div class="-mt-4! py-1 px-2 bg-amber-200 opacity-50 text-xs">
+        PS: Actually I never cared to have a section for my design work, and now I quickly need one
+        to use this site for an application; thus content in this section lacks content and looks
+        rushed, since it IS rushed. By saturday noon (CEST) I should be done. Sorry 🙏
+    </div>
+    <div class="flex flex-row gap-6 pl-1.5! -mt-4! w-full">
+        <div class="w-1 bg-black animation" />
+        <div class="w-full grid grid-cols-2 gap-4">
+            <Showcase
+                id="aira"
+                tier="designs"
+                label="Design for a code editor"
+                desc="Desktop (and mobile) design work for code editing software."
+            />
+            <Showcase
+                id="personaplus"
+                tier="designs"
+                label="Design for a health app"
+                desc="Mobile app design and mockups for a sport / healthcare app."
+            />
+            <!--
+            <Showcase
+                id="dump"
+                tier="designs"
+                label="(Design dump)"
+                desc="A tiny page with several things I made, none big enough for a whole page."
+            />
+            -->
         </div>
     </div>
     <h3 class="animation mb-4 -mt-2! text-xl">Everything else:</h3>
@@ -189,12 +234,13 @@ import HeadProvider from "../components/HeadProvider.astro";
             <p class="animation">
                 Here’s my academic and professional experience appear, in case it interests you.
                 <br />
-                <br />I am still studying and therefore have limited availability for full-time
-                work, however I’m open to any offer.
+                <br />
+                I’m still studying and therefore have limited experience and availability for
+                full-time work, however I’m open to any offer.
                 <br />
                 <br />
                 I’m also open to joining open source projects even if for free, if you wish. Just{" "}
-                <a href="#contact" class="text-emerald-600 underline">
+                <a href="#contact" class="text-emerald-600! hover:text-emerald-400! underline">
                     get in touch
                 </a>
             </p>

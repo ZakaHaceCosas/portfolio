@@ -28,6 +28,7 @@ export default defineConfig({
     },
     redirects: {
         "/projects/": "/#projects",
+        "/designs/": "/#designs",
     },
     adapter: cloudflareAdapter({
         prerenderEnvironment: "node",

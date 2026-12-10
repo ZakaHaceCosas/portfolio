@@ -3,25 +3,26 @@ interface Props {
     id: string;
     label: string;
     desc: string;
+    tier: "designs" | "projects";
 }
 
-const { id, label, desc } = Astro.props;
+const { id, label, desc, tier } = Astro.props;
 
 const imageUrl: string = `/covers/${id}.png`;
 ---
 
-<a href={`projects/${id}`} class="w-full no-underline! animation">
+<a href={`${tier}/${id}`} class="w-full no-underline! animation">
     <div
         class="border-2 h-100 w-full bg-position-[3%] bg-repeat-x hover:cursor-pointer hover:bg-position-[98%] group flex flex-col items-end justify-end border-zinc-400"
         style=`background-image: url(${imageUrl});`
     >
-        <div class="w-full bg-white/70 backdrop-blur-md text-end items-end justify-end p-2! text-black no-underline group-hover:no-underline font-regular group-hover:font-medium flex flex-col">
+        <div class="w-full gap-1 bg-white/70 backdrop-blur-md text-end items-end justify-end p-2! text-black no-underline group-hover:no-underline font-regular group-hover:font-medium flex flex-col">
             <h4 class="leading-[100%] font-bold">{label}</h4>
 
             <div class="leading-[100%]">{desc}</div>
 
             <div class="w-fit mt-2 flex flex-row items-center justify-center gap-2 group-hover:gap-4">
-                <p>See this project</p>
+                <p>See this {tier === "projects" ? "project" : "design work"}</p>
                 <p>&LongRightArrow;</p>
             </div>
         </div>
