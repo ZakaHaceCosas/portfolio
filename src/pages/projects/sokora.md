@@ -3,6 +3,7 @@ layout: ../../layouts/Project.astro
 title: Sokora
 id: sokora
 description: "Sokora, a multipurpose Discord bot."
+color: "#c45ffe"
 chapters:
     - depth: 1
       title: "What it is and what it does"

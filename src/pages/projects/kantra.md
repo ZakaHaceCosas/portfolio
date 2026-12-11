@@ -3,7 +3,7 @@ layout: ../../layouts/Project.astro
 title: Kantra
 id: kantra
 description: "Web-based, self-hosted Access Control System."
-color: "#C55FFF"
+color: "#c01f2c"
 chapters:
     - depth: 1
       title: "What it is and what it does"
@@ -101,9 +101,11 @@ Kantra is not available yet.
 
 <br>
 
-We are developing it between two people[^1] as an additional school project; it will initially be tested in our center and if it proves functional (which it should) it will launch as a product with general availability, at which point I will update this section.
+We are developing it between two people[^1] as a school project; it will initially be tested in our high school and if it proves functional (which it should) it will launch as a product with general availability, at which point I will update this section.
 
 # Screenshots
+
+<small>Note: These were taken before doing L11N work, so UI text is in Spanish</small>
 
 Home page with data:
 
