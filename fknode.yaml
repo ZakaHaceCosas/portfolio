@@ -2,7 +2,7 @@ destroy:
     intensities: "*"
     targets:
         - ".astro"
-        - "docs/_astro"
+        - "dist/_astro"
 commitActions: true
 flagless:
     flaglessUpdate: true

@@ -38,8 +38,15 @@ const { frontmatter }: Props = Astro.props;
     >
         <ToC chapters={frontmatter.chapters} />
         <div style="flex flex-col gap-4">
-            <div style="flex flex-row gap-4">
-                <p class="animation">
+            <div style="display: flex; flex-direction: row; gap: 12px; ">
+                <img
+                    style="max-width: 500px;"
+                    class="animation rounded-lg"
+                    src={`/covers/${frontmatter.id}.avif`}
+                    alt="Design showcase cover"
+                    style="width: 100%;"
+                />
+                <p class="animation w-fit">
                     <em style="font-size: xx-large">{frontmatter.description}</em>
                     <br />
                     &mdash; Design showcase

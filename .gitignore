@@ -26,4 +26,4 @@ pnpm-debug.log*
 .wrangler
 .env*.local
 .env*
-docs/
+dist/

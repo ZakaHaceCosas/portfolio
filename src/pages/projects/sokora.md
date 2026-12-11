@@ -63,11 +63,11 @@ What I did make was designing the entirety of the homepage, and coding most of i
 
 [You can see it here](https://sokora.org/) with all the animations and effects. Some screenshots:
 
-<img src="/screens/sokora_web_1.png" alt="Web screenshot 1" class="proj-d-png" />
+<img src="/screens/sokora_web_1.avif" alt="Web screenshot 1" class="proj-d" />
 
-<img src="/screens/sokora_web_2.png" alt="Web screenshot 2" class="proj-d-png" />
+<img src="/screens/sokora_web_2.avif" alt="Web screenshot 2" class="proj-d" />
 
-<img src="/screens/sokora_web_3.png" alt="Web screenshot 2" class="proj-d-png" />
+<img src="/screens/sokora_web_3.avif" alt="Web screenshot 2" class="proj-d" />
 
 ## Bot per se
 
@@ -122,31 +122,31 @@ It's public and fully free (you can donate, of course, but that's optional).
 ### Screenshots
 
 Leveling > Level up announced, showing a granted reward:
-<img src="/screens/sokora_bot_1.png" alt="Bot screenshot 1" class="proj-d-png" />
+<img src="/screens/sokora_bot_1.avif" alt="Bot screenshot 1" class="proj-d" />
 
 Config > Open control panel:
-<img src="/screens/sokora_bot_2.png" alt="Bot screenshot 2" class="proj-d-png" />
+<img src="/screens/sokora_bot_2.avif" alt="Bot screenshot 2" class="proj-d" />
 
 Config > Control panel with a settings object open:
-<img src="/screens/sokora_bot_3.png" alt="Bot screenshot 3" class="proj-d-png" />
+<img src="/screens/sokora_bot_3.avif" alt="Bot screenshot 3" class="proj-d" />
 
 Config > Control panel with a settings inside an object open:
-<img src="/screens/sokora_bot_4.png" alt="Bot screenshot 4" class="proj-d-png" />
+<img src="/screens/sokora_bot_4.avif" alt="Bot screenshot 4" class="proj-d" />
 
 Config > Change log
-<img src="/screens/sokora_bot_5.png" alt="Bot screenshot 5" class="proj-d-png" />
+<img src="/screens/sokora_bot_5.avif" alt="Bot screenshot 5" class="proj-d" />
 
 Moderation > Message logging
-<img src="/screens/sokora_bot_6.png" alt="Bot screenshot 6" class="proj-d-png" />
+<img src="/screens/sokora_bot_6.avif" alt="Bot screenshot 6" class="proj-d" />
 
 News > Post form
-<img src="/screens/sokora_bot_7.png" alt="Bot screenshot 7" class="proj-d-png" />
+<img src="/screens/sokora_bot_7.avif" alt="Bot screenshot 7" class="proj-d" />
 
 News > Result of posting
-<img src="/screens/sokora_bot_8.png" alt="Bot screenshot 8" class="proj-d-png" />
+<img src="/screens/sokora_bot_8.avif" alt="Bot screenshot 8" class="proj-d" />
 
 News > Viewing a news post from other place
-<img src="/screens/sokora_bot_9.png" alt="Bot screenshot 9" class="proj-d-png" />
+<img src="/screens/sokora_bot_9.avif" alt="Bot screenshot 9" class="proj-d" />
 
 Misc > User profile
-<img src="/screens/sokora_bot_10.png" alt="Bot screenshot 10" class="proj-d-png" />
+<img src="/screens/sokora_bot_10.avif" alt="Bot screenshot 10" class="proj-d" />

@@ -12,7 +12,7 @@ import HeadProvider from "../components/HeadProvider.astro";
 <HeadProvider />
 
 <Layout>
-    <header class="flex flex-col md:flex-row gap-4 mb-2">
+    <header class="flex flex-col md:flex-row gap-4 mb-4">
         <div class="flex h-16 items-stretch animation group">
             <!--rombus bg hack is intentional-->
             <div class="aspect-square h-full bg-[url(/design/icn_b.avif)] bg-cover bg-center bg-no-repeat [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]"></div>
@@ -24,11 +24,11 @@ import HeadProvider from "../components/HeadProvider.astro";
         <h1 class="animation font-bold leading-[110%]">
             Good morning, afternoon, night or whenever you’re here.
             <br />
-            <span class="font-thin">I am Zaka</span>
+            <span class="font-thin">I am Zaka</span>, UI designer and frontend developer
         </h1>
     </header>
 
-    <main>
+    <main class="flex flex-col gap-4">
         <p class="md:max-w-2xl animation">
             I’m Zaka, a 🇪🇸 Spanish UI/UX designer with many years of experience, and also a junior
             software developer. I make stuff; mainly with TypeScript, Svelte, or the Figma design
@@ -42,178 +42,170 @@ import HeadProvider from "../components/HeadProvider.astro";
             my experience. This website counts too, it’s hand made with Astro JS and a lot of
             (painful) CSS :)
         </p>
-        <div class="animation py-1 px-2 bg-amber-200 text-sm">
-            This site is being (re)worked on. I am aware some things look wrong, are wrong or don’t
-            work. It shouldn’t be too bad to browse the site.
-        </div>
-        <div class="flex flex-row gap-2 items-baseline">
-            <div class="flex h-4 items-stretch animation">
-                <div class="aspect-square h-full bg-black bg-cover bg-center bg-no-repeat [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]"></div>
+        <div class="flex flex-col gap-1">
+            <div class="flex flex-row gap-2 items-baseline">
+                <div class="flex h-4 items-stretch animation">
+                    <div class="aspect-square h-full bg-black bg-cover bg-center bg-no-repeat [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]"></div>
+                </div>
+                <h2 class="text-2xl animation">Tooling I know</h2>
             </div>
-            <h2 class="text-2xl animation">Tooling I know</h2>
-        </div>
-        <div class="flex flex-row gap-4 pl-1.5! w-full">
-            <div class="w-1 bg-black animation" />
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-2 w-full">
+            <div class="flex flex-row gap-4 pl-1.5! w-full">
+                <div class="w-1 bg-black animation-bar" />
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 w-full">
+                    <div class="rounded-xl rounded-r-sm flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
+                        <Icon name="FIGMA" width={40} height={40} />
+                        <p>Interface design with Figma</p>
+                    </div>
+                    <div class="rounded-sm flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
+                        <Icon name="JAVASCRIPT-BUT-BETTER" width={40} height={40} />
+                        <p>Developing in TypeScript</p>
+                    </div>
+                    <div class="rounded-xl rounded-l-sm flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
+                        <Icon name="SVELTE" width={40} height={40} />
+                        <p>Simple apps with Svelte</p>
+                    </div>
+                    <!--
                 <div class="flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
-                    <Icon name="FIGMA" width={40} height={40} />
-                    <p>Interface design with Figma</p>
+                    <Icon name="DOTNET" width={40} height={40} />
+                    <p>Basics of C# and dotNET</p>
                 </div>
                 <div class="flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
-                    <Icon name="JAVASCRIPT-BUT-BETTER" width={40} height={40} />
-                    <p>Developing in TypeScript</p>
+                    <Icon name="REACT" width={40} height={40} />
+                    <p>Basics of ReactJS</p>
                 </div>
-                <div class="flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
-                    <Icon name="SVELTE" width={40} height={40} />
-                    <p>Simple apps with Svelte</p>
+                -->
                 </div>
-                <!--
-            <div class="flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
-                <Icon name="DOTNET" width={40} height={40} />
-                <p>Basics of C# and dotNET</p>
-            </div>
-            <div class="flex flex-row items-center justify-start gap-2 p-4! bg-(--extraBg) [border:var(--cardStroke)]! animation">
-                <Icon name="REACT" width={40} height={40} />
-                <p>Basics of ReactJS</p>
-            </div>
-            -->
             </div>
         </div>
+        <div class="flex flex-col gap-1">
+            <div class="flex flex-row gap-2 items-baseline">
+                <div class="flex h-4 items-stretch animation">
+                    <div class="aspect-square h-full bg-black bg-cover bg-center bg-no-repeat [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]"></div>
+                </div>
 
-        <div class="flex flex-row gap-2 items-baseline">
-            <div class="flex h-4 items-stretch animation">
-                <div class="aspect-square h-full bg-black bg-cover bg-center bg-no-repeat [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]"></div>
+                <h2 class="text-2xl animation">Things I’ve worked on</h2>
             </div>
-
-            <h2 class="text-2xl animation">Things I’ve worked on</h2>
-        </div>
-        <h3 class="animation text-xl" id="designs">
-            Design works:
-        </h3>
-        <p class="animation">
-            Some were for real projects, others simply exist to demonstrate skill. Click any to see
-        </p>
-        <div class="py-1 px-2 bg-zinc-300 text-xs my-1 animation">
-            PS: Actually this section is new, I never had a section for my design work and now I
-            quickly need one to show; thus all design showcases may lack content or look rushed 🙏 I
-            am gradually working on them
-        </div>
-        <div class="flex flex-row gap-4 pl-1.5! w-full">
-            <div class="w-1 bg-black animation" />
-            <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-                <Showcase
-                    id="aira"
-                    tier="designs"
-                    label="Design for a code editor"
-                    desc="Desktop (and mobile) design work for code editing software."
-                />
-                <Showcase
-                    id="personaplus"
-                    tier="designs"
-                    label="Design for a health app"
-                    desc="Mobile app design and mockups for a sport / healthcare app."
-                />
-                <Showcase
-                    id="brm5"
-                    tier="designs"
-                    label="Redesigns for FPS/TPS game UI"
-                    desc="A bunch of (fan-made) design reworks for a videogame."
-                />
-                <!--
-            <Showcase
-                id="dump"
-                tier="designs"
-                label="(Design dump)"
-                desc="A tiny page with several things I made, none big enough for a whole page."
-            />
-            -->
-            </div>
-        </div>
-        <h3 class="animation text-xl" id="projects">
-            Full-scale projects:
-        </h3>
-        <p class="mb-4 animation">
-            Coding projects I’ve been part of that I’ve put much work into. Click any to read a
-            write-up
-        </p>
-        <div class="flex flex-row gap-4 pl-1.5! w-full">
-            <div class="w-1 bg-black animation" />
-            <div class="w-full flex flex-col md:flex-row gap-4">
-                <Showcase
-                    id="sokora"
-                    tier="projects"
-                    label="Sokora, the multipurpose Discord bot"
-                    desc="A free, complete and intuitive bot; based on discord.js."
-                />
-                <Showcase
-                    id="kantra"
-                    tier="projects"
-                    label="Kantra, the accesses control software"
-                    desc="A self-host-first, web-based Access Control System for education institutions."
-                />
-            </div>
-        </div>
-        <h3 class="animation mb-4 text-xl">Everything else:</h3>
-        <div class="flex flex-row gap-4 pl-1.5! w-full">
-            <div class="w-1 bg-black animation" />
-            <div class="w-full flex flex-col gap-4">
-                <p>I’ve made packages</p>
-                <div class="bento">
-                    <ZakaBox
-                        url="https://github.com/ZakaHaceCosas/dev-utils"
-                        name="dev-utils"
-                        boxClass="box-npm"
-                        boxIcon={{
-                            type: "svg",
-                            name: "npm",
-                        }}
-                        label="jsr and npm"
-                        desc="A bunch of JavaScript utility packages (for strings, numbers and more)."
-                        location="jsr.io and npmjs.com"
+            <h3 class="animation text-xl" id="designs">
+                Design works:
+            </h3>
+            <p class="animation">
+                Some were for real projects, others simply exist to demonstrate skill. Click any to
+                see
+            </p>
+            <div class="flex flex-row gap-4 pl-1.5 w-full">
+                <div class="w-1 bg-black animation-bar" />
+                <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <Showcase
+                        id="aira"
+                        tier="designs"
+                        label="Design for a code editor"
+                        desc="Desktop (and mobile) design work for code editing software."
                     />
-                    <ZakaBox
-                        url="https://jsr.io/@subetedesu/honlvlimport"
-                        name="@subetedesu/honlvlimport"
-                        boxClass="box-jsr"
-                        boxIcon={{
-                            type: "svg",
-                            name: "jsr",
-                        }}
-                        label="jsr"
-                        desc="Package to import leveling data from several Discord bots."
-                        location="jsr.io"
+                    <Showcase
+                        id="personaplus"
+                        tier="designs"
+                        label="Design for a health app"
+                        desc="Mobile app design and mockups for a sport / healthcare app."
                     />
+                    <Showcase
+                        id="brm5"
+                        tier="designs"
+                        label="Redesigns for FPS/TPS game UI"
+                        desc="A bunch of (fan-made) design reworks for a videogame."
+                    />
+                    <!--
+                <Showcase
+                    id="dump"
+                    tier="designs"
+                    label="(Design dump)"
+                    desc="A tiny page with several things I made, none big enough for a whole page."
+                />
+                -->
                 </div>
-                <p>And contributed to open source :)</p>
-                <div class="bento">
-                    <ZakaBox
-                        url="https://codeberg.org/NotabenaDesu/Notabena"
-                        name="Notabena"
-                        boxIcon={{
-                            type: "image",
-                            name: "notabean",
-                        }}
-                        boxClass="box-beans"
-                        label="Contributed as developer"
-                        desc="A simple command-line note-taking app."
-                        location="codeberg.org/notabenadesu"
+            </div>
+            <h3 class="animation text-xl" id="projects">
+                Full-scale projects:
+            </h3>
+            <p class="animation">
+                Coding projects I’ve been part of that I’ve put much work into. Click any to read a
+                write-up
+            </p>
+            <div class="flex flex-row gap-4 pl-1.5! w-full">
+                <div class="w-1 bg-black animation-bar" />
+                <div class="w-full flex flex-col md:flex-row gap-4">
+                    <Showcase
+                        id="sokora"
+                        tier="projects"
+                        label="Sokora, the multipurpose Discord bot"
+                        desc="A free, complete and intuitive bot; based on discord.js."
                     />
-                    <ZakaBox
-                        url="https://vuelto.pp.ua/"
-                        name="Vuelto"
-                        boxIcon={{
-                            type: "image",
-                            name: "vuelta",
-                        }}
-                        boxClass="box-vuelta"
-                        label="Contributed as designer and copywriter"
-                        desc="A tiny, work in progress Go game engine"
-                        location="vuelto.pp.ua"
+                    <Showcase
+                        id="kantra"
+                        tier="projects"
+                        label="Kantra, the accesses control software"
+                        desc="A self-host-first, web-based Access Control System for education institutions."
                     />
                 </div>
             </div>
+            <h3 class="animation text-xl">Everything else:</h3>
+            <div class="flex flex-row gap-4 pl-1.5! w-full">
+                <div class="w-1 bg-black animation-bar" />
+                <div class="w-full flex flex-col gap-4">
+                    <p>I’ve made packages</p>
+                    <div class="bento">
+                        <ZakaBox
+                            url="https://github.com/ZakaHaceCosas/dev-utils"
+                            name="dev-utils"
+                            boxClass="box-npm"
+                            boxIcon={{
+                                type: "svg",
+                                name: "npm",
+                            }}
+                            desc="A bunch of JavaScript utility packages (for strings, numbers and more)."
+                            location="jsr.io and npmjs.com"
+                        />
+                        <ZakaBox
+                            url="https://jsr.io/@subetedesu/honlvlimport"
+                            name="@subetedesu/honlvlimport"
+                            boxClass="box-jsr"
+                            boxIcon={{
+                                type: "svg",
+                                name: "jsr",
+                            }}
+                            desc="Package to import leveling data from several Discord bots."
+                            location="jsr.io"
+                        />
+                    </div>
+                    <p>And contributed to open source :)</p>
+                    <div class="bento">
+                        <ZakaBox
+                            url="https://codeberg.org/NotabenaDesu/Notabena"
+                            name="Notabena"
+                            boxIcon={{
+                                type: "image",
+                                name: "notabean",
+                            }}
+                            boxClass="box-beans"
+                            labels={["Contributed as developer"]}
+                            desc="A simple command-line note-taking app."
+                            location="codeberg.org/notabenadesu"
+                        />
+                        <ZakaBox
+                            url="https://vuelto.pp.ua/"
+                            name="Vuelto"
+                            boxIcon={{
+                                type: "image",
+                                name: "vuelta",
+                            }}
+                            boxClass="box-vuelta"
+                            labels={["Contributed as designer and copywriter"]}
+                            desc="A tiny, work in progress Go game engine"
+                            location="vuelto.pp.ua"
+                        />
+                    </div>
+                </div>
+            </div>
         </div>
-
         <div class="flex flex-row gap-2 items-baseline">
             <div class="flex h-4 items-stretch animation">
                 <div class="aspect-square h-full bg-black bg-cover bg-center bg-no-repeat [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]"></div>
@@ -223,7 +215,7 @@ import HeadProvider from "../components/HeadProvider.astro";
             </h2>
         </div>
         <div class="flex flex-row gap-4 pl-1.5! w-full">
-            <div class="w-1 bg-black animation" />
+            <div class="w-1 bg-black animation-bar" />
             <div class="bento">
                 <ZakaBox
                     url="https://www.linkedin.com/in/zakahacecosas/"
@@ -233,19 +225,13 @@ import HeadProvider from "../components/HeadProvider.astro";
                         name: "in",
                     }}
                     boxClass="box-in"
-                    desc="Professional information."
-                    location="working experience"
+                    desc="Here’s my academic and professional experience appear, in case it interests you."
+                    location="Working experience"
                 />
                 <p class="animation">
-                    Here’s my academic and professional experience appear, in case it interests you.
-                    <br />
-                    <br />
                     I’m still studying and therefore have limited experience and availability for
-                    full-time work, however I’m open to any offer.
-                    <br />
-                    <br />
-                    I’m also open to joining open source projects even if for free, if you wish.
-                    Just{" "}
+                    full-time work, however I’m open to any offer. I’m also open to joining open
+                    source projects even if for free, if you wish. Just{" "}
                     <a href="#contact" class="text-emerald-600! hover:text-emerald-400! underline">
                         get in touch
                     </a>
@@ -261,7 +247,7 @@ import HeadProvider from "../components/HeadProvider.astro";
         </div>
 
         <div class="flex flex-row gap-4 pl-1.5! w-full">
-            <div class="w-1 bg-black animation" />
+            <div class="w-1 bg-black animation-bar" />
             <div class="bento">
                 <ZakaBox
                     url="https://sokora.org/"
@@ -272,7 +258,11 @@ import HeadProvider from "../components/HeadProvider.astro";
                         name: "sokoballs",
                     }}
                     boxClass="box-neboola"
-                    label="Working as lead designer + bot developer (TypeScript) + web developer (Svelte)"
+                    labels={[
+                        "Lead designer",
+                        "Bot developer (TypeScript)",
+                        "Web developer (Svelte)",
+                    ]}
                     desc="A very complete Discord bot."
                 />
                 <ZakaBox
@@ -283,7 +273,7 @@ import HeadProvider from "../components/HeadProvider.astro";
                     }}
                     name="Hokki"
                     boxClass="box-hokkas"
-                    label="Working as R&D researcher"
+                    labels={["R&D researcher"]}
                     desc="Discord toolkit to create as much value with AI as possible."
                     location="shard.es"
                 />
@@ -299,7 +289,7 @@ import HeadProvider from "../components/HeadProvider.astro";
             </h2>
         </div>
         <div class="flex flex-row gap-4 pl-1.5! w-full">
-            <div class="w-1 bg-black animation" />
+            <div class="w-1 bg-black animation-bar" />
             <div class="bento">
                 <ZakaBox
                     url="https://discord.com/users/1136046074700771400/"

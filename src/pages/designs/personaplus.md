@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/DesignReel.astro
 title: Design for a health app
-id: pp
+id: personaplus
 description: "An attempt at designing an all-in-one health app"
 color: "#3280FF"
 chapters:
@@ -23,8 +23,8 @@ Whether the sample content makes any sense or not is a different thing, I’m no
 
 Home page + Flow for an activity routine (think of apps like [Adidas Running](https://apps.apple.com/es/app/adidas-running-corre-con-gps/id336599882) when you get to run; that kind of screen):
 
-<img src="/screens/pp_1.png" alt="Design screenshot 1, showcasing the flow to a sport routine" />
+<img src="/screens/pp_1.avif" alt="Design screenshot 1, showcasing the flow to a sport routine" />
 
 Home page then flow to edit a routine:
 
-<img src="/screens/pp_2.png" alt="Design screenshot 2, showcasing the flow to edit a saved routine" />
+<img src="/screens/pp_2.avif" alt="Design screenshot 2, showcasing the flow to edit a saved routine" />

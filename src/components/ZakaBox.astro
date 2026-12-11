@@ -8,15 +8,15 @@ interface Props {
         type: "image" | "svg";
         name: string;
     };
-    label?: string;
+    labels?: string[];
     name: string;
     desc?: string;
     location: string;
 }
 
-const { url, boxClass, boxIcon, label, name, desc, location } = Astro.props;
+const { url, boxClass, boxIcon, labels, name, desc, location } = Astro.props;
 
-const className: string = `group bg-(--extraBg) [border:var(--cardStroke)]! animation ${boxClass}`;
+const className: string = `group bg-(--extraBg) [border:var(--cardStroke)]! rounded-xl animation ${boxClass}`;
 const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
 ---
 
@@ -24,7 +24,7 @@ const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
     <div class={className}>
         <div class="flex flex-row items-end gap-2">
             {boxIcon && boxIcon.type === "svg" ? (
-                <div class="w-14 h-14 flex items-center justify-center bg-zinc-500/10 rounded-br-xl">
+                <div class="w-14 h-14 flex items-center justify-center bg-zinc-500/10 rounded-tl-xl rounded-br-xl">
                     <Icon name={boxIcon.name} width={38} height={38} />
                 </div>
             ) : (
@@ -36,7 +36,7 @@ const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
                         width="56"
                         height="56"
                         loading="lazy"
-                        class="rounded-br-xl"
+                        class="rounded-br-xl rounded-tl-xl"
                     />
                 )
             )}
@@ -47,9 +47,17 @@ const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
         </div>
         <div class="p-2">
             {desc && <p>{desc}</p>}
-            {label && <div class="text-sm p-1 w-fit bg-(--extraBg) font-light">{label}</div>}
+            {labels && (
+                <div class="flex flex-row gap-1">
+                    {(labels as string[]).map((label) => (
+                        <div class="text-sm text-gray-800 rounded-md px-2 py-1 w-fit bg-(--extraBg) font-light">
+                            {label}
+                        </div>
+                    ))}
+                </div>
+            )}
             <div class="mt-2 group-hover:gap-4 gap-2 flex flex-row items-center w-fit">
-                <p>GO</p>
+                <p>See</p>
                 <p>&LongRightArrow;</p>
             </div>
         </div>

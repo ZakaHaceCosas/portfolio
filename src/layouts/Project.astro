@@ -19,7 +19,7 @@ const { frontmatter }: Props = Astro.props;
 <HeadProvider
     title={frontmatter.title}
     description={frontmatter.description}
-    banner_url={`https://me.zhc.es/covers/${frontmatter.id}.png`}
+    banner_url={`https://me.zhc.es/covers/${frontmatter.id}.avif`}
     color={frontmatter.color}
 />
 
@@ -43,7 +43,7 @@ const { frontmatter }: Props = Astro.props;
                 <img
                     style="max-width: 500px;"
                     class="animation"
-                    src={`/covers/${frontmatter.id}.png`}
+                    src={`/covers/${frontmatter.id}.avif`}
                     alt="Project cover"
                     style="width: 100%;"
                 />

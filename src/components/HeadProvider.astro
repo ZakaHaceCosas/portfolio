@@ -58,7 +58,7 @@ const {
                         "name": "Sokora",
                         "url": "https://me.zhc.es/projects/sokora",
                         "description": "Development of a multipurpose Discord bot.",
-                        "image": "https://me.zhc.es/covers/sokora.png"
+                        "image": "https://me.zhc.es/covers/sokora.avif"
                     }
                 ]
             }
@@ -103,8 +103,9 @@ const {
         /* AOS */
         // animate on scroll with intersection observer API
         // if for some reason you're inspecting this, feel free to copy it lol
-        const thingsToAnimate: NodeListOf<HTMLElement> =
-            document.querySelectorAll<HTMLElement>(".animation");
+        const thingsToAnimate: NodeListOf<HTMLElement> = document.querySelectorAll<HTMLElement>(
+            ".animation, .animation-bar",
+        );
 
         let counter = 0;
 
@@ -114,9 +115,12 @@ const {
 
                 if (entry.isIntersecting) {
                     counter++;
+                    const isBar = targetElement.classList.contains("animation-bar");
                     setTimeout(() => {
-                        targetElement.classList.add("scroll-animation");
-                    }, counter * 250);
+                        isBar
+                            ? targetElement.classList.add("scroll-animation-bar")
+                            : targetElement.classList.add("scroll-animation");
+                    }, counter * 150);
 
                     observer.unobserve(targetElement); // animate once
                     setTimeout(() => {

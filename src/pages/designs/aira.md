@@ -49,20 +49,20 @@ plus, the mobile UI was made only in Variant B’s design language
 
 This is most of what was made for Variant A:
 
-<img src="/screens/aira_1.png" alt="Variant A of the Aira design, showing all frames that were made" />
+<img src="/screens/aira_1.avif" alt="Variant A of the Aira design, showing all frames that were made" />
 
 Zooming in a little to view the details of some screens:
 
-<img src="/screens/aira_2.png" alt="Zoom into main screens of Variant A" />
+<img src="/screens/aira_2.avif" alt="Zoom into main screens of Variant A" />
 
 ## Variant B
 
 Variant B looks very different. It didn’t have as much work made for the home page, but it did have work done for the editor:
 
-<img src="/screens/aira_3.png" alt="Main screens of Variant B" />
+<img src="/screens/aira_3.avif" alt="Main screens of Variant B" />
 
 # Mobile UI
 
 Yep! It’s hard to make a phone layout ergonomic enough to develop software, but I tried.
 
-<img src="/screens/aira_mobile.png" alt="Variant B design for mobile" />
+<img src="/screens/aira_mobile.avif" alt="Variant B design for mobile" />

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/DesignReel.astro
 title: Game-inspired artwork and redesigns
-id: pp
+id: brm5
 description: "A bunch of “fan“ design works around videogame BRM5"
 color: "#CD982C"
 chapters:
@@ -40,11 +40,11 @@ So far I have two of them that I consider good enough to show here.
 
 First one is this, made prior to the game itself redoing its UI. It tries to adapt to the old design as much as I could.
 
-![Design images for suggestion post 1](/screens/brm_sug_1.png)
+![Design images for suggestion post 1](/screens/brm_sug_1.avif)
 
 Second one is this, made after new UI. If it wasn’t for me using the same sample image everywhere, it does look like it belongs to the actual game UI (at least IMHO :))
 
-![Design images for suggestion post 2](/screens/brm_sug_2.png)
+![Design images for suggestion post 2](/screens/brm_sug_2.avif)
 
 ## Game redesign
 
@@ -55,28 +55,30 @@ This takes more work, as it was done more or less from scratch. If you actually 
 
 I didn’t recreate every page, as predictable.
 
-![Some UI designs](/screens/brm_ui_1.png)
+![Some UI designs](/screens/brm_ui_1.avif)
 
-![More UI designs](/screens/brm_ui_2.png)
+![More UI designs](/screens/brm_ui_2.avif)
 
 This next part came later, after a teaser of the game’s new (current) design was posted by the developers. This is mostly a recreation rather than a redesign of one of its components (it _was going to be_ redesigned, but it never did)
 
-![Recreation of the VRP](/screens/brm_ui_3.png)
+![Recreation of the VRP](/screens/brm_ui_3.avif)
 
 # Logo artwork
 
-One day I woke up, had a game session consisting of this an another game (HELLMET), and then chose to do this for no reason:
+Actually, the game logo of this showcase’s cover is NOT the game’s logo at all.
 
-<img src="/screens/brm_hmt.png" alt="Logo work mixing the rather complex logo of a separate game, HELLMET, with the name of BRM5" />
+See, one day I woke up, had a game session consisting of this an another game (HELLMET), and then chose to do this for no reason:
+
+<img src="/screens/brm_hmt.avif" alt="Logo work mixing the rather complex logo of a separate game, HELLMET, with the name of BRM5" />
 
 A highly detailed replica of the HELLMET logo using BRM5 as its content.
 
 It took me a LOT of time, not because it was hard, but because of the amount of tiny shapes and vector edits that it needed. There was around 150 shapes (doesn’t sound like a lot, but think that you start empty and need to figure out how to make it look good without a clear reference. You can’t copy the original logo because different letters will behave differently; so during the process many more trial-and-error shapes existed. It took time)
 
-<img src="/screens/brm_hmt_2.png" alt="Showing some of the tiny shapes it has" />
+<img src="/screens/brm_hmt_2.avif" alt="Showing some of the tiny shapes it has" />
 
 And yep, the shattered glass is hand drawn (well, “hand vectorized“ with a mouse) too.
 
-<img src="/screens/brm_hmt_3.png" alt="Showing the vector of the logo" />
+<img src="/screens/brm_hmt_3.avif" alt="Showing the vector of the logo" />
 
 I think this is unironically the most detailed logo I’ve made. The few times I had to do logotype work I always did it flat, and while this one’s technically flat it does have more than four shapes 😅

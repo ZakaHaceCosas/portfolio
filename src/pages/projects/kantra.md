@@ -109,15 +109,15 @@ We are developing it between two people[^1] as a school project; it will initial
 
 Home page with data:
 
-<img src="/screens/kantra_1.png" alt="Screenshot 1" class="proj-d-png" />
+<img src="/screens/kantra_1.avif" alt="Screenshot 1" class="proj-d" />
 
 Register entry from reception:
 
-<img src="/screens/kantra_2.png" alt="Screenshot 2" class="proj-d-png" />
+<img src="/screens/kantra_2.avif" alt="Screenshot 2" class="proj-d" />
 
 Self-registration:
 
-<img src="/screens/kantra_3.png" alt="Screenshot 3" class="proj-d-png" />
+<img src="/screens/kantra_3.avif" alt="Screenshot 3" class="proj-d" />
 
 (It should be clarified that these are old ones; not too long ago we started re-designing Kantra using our own design instead of Microsoft Fluent 2; I will update the screenshots as soon as it is finished)
 

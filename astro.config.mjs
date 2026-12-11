@@ -11,7 +11,7 @@ export default defineConfig({
     trailingSlash: "ignore",
     compressHTML: true,
     integrations: [icon()],
-    outDir: "./docs",
+    outDir: "./dist",
     fonts: [
         {
             provider: fontProviders.fontsource(),
