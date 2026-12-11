@@ -10,7 +10,7 @@ interface Props {
 const { chapters } = Astro.props;
 ---
 
-<div class="toc1">
+<div class="toc1 p-2 bg-black/10 rounded-md animation">
     <h2>Table of Contents</h2>
     {chapters.map((chapter: Props["chapters"][number]) => (
         <div>

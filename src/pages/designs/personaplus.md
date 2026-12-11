@@ -3,7 +3,7 @@ layout: ../../layouts/DesignReel.astro
 title: Design for a health app
 id: pp
 description: "An attempt at designing an all-in-one health app"
-color: "#C55FFF"
+color: "#3280FF"
 chapters:
     - depth: 1
       title: "Context"

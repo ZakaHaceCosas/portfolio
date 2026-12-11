@@ -8,6 +8,18 @@ chapters:
     - depth: 1
       title: "Context"
       href: "context"
+    - depth: 1
+      title: "Desktop UI"
+      href: "desktop-ui"
+    - depth: 2
+      title: "Variant A"
+      href: "variant-a"
+    - depth: 2
+      title: "Variant B"
+      href: "variant-b"
+    - depth: 1
+      title: "Mobile UI"
+      href: "mobile-ui"
 ---
 
 # Context

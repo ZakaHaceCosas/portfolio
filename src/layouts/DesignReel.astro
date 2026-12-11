@@ -23,7 +23,7 @@ const { frontmatter }: Props = Astro.props;
 />
 
 <Layout>
-    <h1 class="animation">
+    <h1 class="animation" style={`--href-color: ${frontmatter.color}!important`}>
         <span style="font-weight: 400;">
             <a href="/">Zaka</a> &gt;
         </span>
@@ -32,10 +32,13 @@ const { frontmatter }: Props = Astro.props;
         </span>
         &gt; {frontmatter.title}
     </h1>
-    <div style="display: flex; flex-direction: row; gap: 12px;">
+    <div
+        class="flex lg:flex-row flex-col gap-4 mt-4"
+        style={`--href-color: ${frontmatter.color}!important`}
+    >
         <ToC chapters={frontmatter.chapters} />
-        <div style="display: flex; flex-direction: column; gap: 12px; ">
-            <div style="display: flex; flex-direction: row; gap: 12px; ">
+        <div style="flex flex-col gap-4">
+            <div style="flex flex-row gap-4">
                 <p class="animation">
                     <em style="font-size: xx-large">{frontmatter.description}</em>
                     <br />
