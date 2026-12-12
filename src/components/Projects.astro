@@ -1,12 +1,13 @@
 ---
 import ZakaBox from "../components/ZakaBox.astro";
+import Bento from "./Bento.astro";
 ---
 
 <h2 class="text-2xl font-bold">Some stuff I make</h2>
 
 <h3 class="text-xl">I've created these projects</h3>
 
-<div class="bento">
+<Bento>
     <ZakaBox
         url="https://me.zhc.es/projects/kantra"
         name="Kantra"
@@ -15,7 +16,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             name: "kantera",
         }}
         boxClass="box-kantera"
-        label="Web app, made with Svelte and Bun"
+        labels={["Svelte", "Bun"]}
         desc="Access Control System for learning institutions."
         location="Work in progress"
     />
@@ -27,11 +28,11 @@ import ZakaBox from "../components/ZakaBox.astro";
             name: "nodular",
         }}
         boxClass="box-nodular"
-        label="CLI tool, made with Deno"
+        labels={["Deno"]}
         desc="Automation CLI for NodeJS (and other stacks) developers. Fairly powerful."
         location="fuckingnode.github.io"
     />
-</div>
+</Bento>
 <p>There's also smaller things, like packages</p>
 <div class="bento">
     <ZakaBox
@@ -42,7 +43,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             type: "svg",
             name: "npm",
         }}
-        label="jsr and npm"
+        labels={["jsr", "npm"]}
         desc="A bunch of JavaScript utility packages (for strings, numbers and more)."
         location="jsr.io and npmjs.com"
     />
@@ -54,7 +55,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             type: "svg",
             name: "jsr",
         }}
-        label="jsr"
+        labels={["jsr"]}
         desc="Package to import leveling data from several Discord bots."
         location="jsr.io"
     />
@@ -91,8 +92,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             name: "notabean",
         }}
         boxClass="box-beans"
-        label="Contributed as developer (Golang)"
-        ,
+        labels={["Contributed as developer (Golang)"]}
         desc="A simple and great note-taking app."
         location="Currently abandoned"
     />
@@ -138,7 +138,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             name: "vuelta",
         }}
         boxClass="box-vuelta"
-        label="Contributed as designer and copywriter"
+        labels={["Contributed as designer"]}
         desc="A game engine in Golang"
         location="vuelto.pp.ua"
     />
@@ -162,7 +162,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             name: "kbi",
         }}
         boxClass="box-kbi"
-        label="CLI tool, made with Bun + Web app, made with Preact"
+        labels={["Bun", "Preact"]}
         desc="Universal client for the majority of package managers."
         location="(Currently) abandoned"
     />
@@ -174,7 +174,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             name: "ovs",
         }}
         boxClass="box-ovs"
-        label="Desktop app, made with Tauri and Bun"
+        labels={["Bun", "Tauri"]}
         desc="Simple desktop program for stock management."
         location="Abandoned"
     />
@@ -186,7 +186,7 @@ import ZakaBox from "../components/ZakaBox.astro";
             name: "exponential",
         }}
         boxClass="box-exponential"
-        label="Android app, made with React Native"
+        labels={["Node.js", "React Native", "Expo"]}
         desc="Small health app I never finished."
         location="Abandoned; personaplus.zhc.es"
     />

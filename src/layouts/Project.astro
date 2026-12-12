@@ -1,7 +1,5 @@
 ---
-import HeadProvider from "../components/HeadProvider.astro";
-import ToC from "../components/ToC.astro";
-import Layout from "./Layout.astro";
+import BaseWriteupLayout from "./BaseWriteupLayout.astro";
 
 interface Props {
     frontmatter: Record<"title" | "description" | "color" | "id", string> & {
@@ -16,46 +14,11 @@ interface Props {
 const { frontmatter }: Props = Astro.props;
 ---
 
-<HeadProvider
-    title={frontmatter.title}
-    description={frontmatter.description}
-    banner_url={`https://me.zhc.es/covers/${frontmatter.id}.avif`}
-    color={frontmatter.color}
-/>
-
-<Layout>
-    <h1 class="animation" style={`--href-color: ${frontmatter.color}!important`}>
-        <span style="font-weight: 400;">
-            <a href="/">Zaka</a> &gt;
-        </span>
-        <span style="font-weight: 400;">
-            <a href="/projects">Projects</a>
-        </span>
-        &gt; {frontmatter.title}
-    </h1>
-    <div
-        class="flex lg:flex-row flex-col gap-4 mt-4"
-        style={`--href-color: ${frontmatter.color}!important`}
-    >
-        <ToC chapters={frontmatter.chapters} />
-        <div style="flex flex-col gap-4">
-            <div style="display: flex; flex-direction: row; gap: 12px; ">
-                <img
-                    style="max-width: 500px;"
-                    class="animation"
-                    src={`/covers/${frontmatter.id}.avif`}
-                    alt="Project cover"
-                    style="width: 100%;"
-                />
-                <p class="animation w-fit">
-                    <em style="font-size: xx-large">{frontmatter.description}</em>
-                    <br />
-                    &mdash; Project page
-                </p>
-            </div>
-            <div style="max-width:1500px;" class="blogsite flex flex-col gap-2">
-                <slot />
-            </div>
-        </div>
-    </div>
-</Layout>
+<BaseWriteupLayout
+    frontmatter={frontmatter}
+    baseDesc="Project page"
+    baseName="Projects"
+    baseHref="/projects"
+>
+    <slot />
+</BaseWriteupLayout>

@@ -4,7 +4,7 @@ import { Font } from "astro:assets";
 interface Props {
     title?: string;
     description?: string;
-    banner_url?: string;
+    banner_url?: string | null;
     color?: string;
 }
 
@@ -116,11 +116,14 @@ const {
                 if (entry.isIntersecting) {
                     counter++;
                     const isBar = targetElement.classList.contains("animation-bar");
-                    setTimeout(() => {
-                        isBar
-                            ? targetElement.classList.add("scroll-animation-bar")
-                            : targetElement.classList.add("scroll-animation");
-                    }, counter * 150);
+                    setTimeout(
+                        () => {
+                            isBar
+                                ? targetElement.classList.add("scroll-animation-bar")
+                                : targetElement.classList.add("scroll-animation");
+                        },
+                        counter * (isBar ? 200 : 100),
+                    );
 
                     observer.unobserve(targetElement); // animate once
                     setTimeout(() => {

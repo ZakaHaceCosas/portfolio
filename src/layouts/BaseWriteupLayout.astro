@@ -1,0 +1,68 @@
+---
+import HeadProvider from "../components/HeadProvider.astro";
+import ToC from "../components/ToC.astro";
+import Layout from "./Layout.astro";
+
+interface Props {
+    frontmatter: Record<"title" | "description" | "color" | "id", string> & {
+        chapters: {
+            depth: number;
+            title: string;
+            href: string;
+        }[];
+    };
+    baseHref: string;
+    baseName: string;
+    baseDesc: string;
+}
+
+const { frontmatter, baseHref, baseName, baseDesc }: Props = Astro.props;
+---
+
+<HeadProvider
+    title={frontmatter.title}
+    description={frontmatter.description}
+    banner_url={null}
+    color={frontmatter.color}
+/>
+
+<Layout>
+    <h1 class="animation" style={`--href-color: ${frontmatter.color}!important`}>
+        <span class="font-light">
+            <a href="/">Zaka</a> &gt;
+            <a href={baseHref}>{baseName}</a>
+        </span>
+        &gt; {frontmatter.title}
+    </h1>
+    <div
+        class="flex lg:flex-row flex-col gap-4 mt-4"
+        style={`--href-color: ${frontmatter.color}!important`}
+    >
+        <ToC chapters={frontmatter.chapters} />
+        <div class="flex flex-col gap-4">
+            <div class="flex flex-col lg:flex-row gap-4">
+                <img
+                    class="lg:max-w-120 max-w-160 w-full animation rounded-lg"
+                    src={`/covers/${frontmatter.id}.avif`}
+                    alt="Article cover"
+                />
+                <p class="animation w-fit">
+                    <em class="text-3xl lg:text-5xl">{frontmatter.description}</em>
+                    <br />
+                    &mdash; {baseDesc}
+                </p>
+            </div>
+            <div class="flex flex-row gap-4 w-full h-full">
+                <div class="lg:flex hidden flex-col gap-2 items-center h-full">
+                    <div class="flex h-4 items-stretch animation mt-3">
+                        <div class="aspect-square h-full bg-stone-300 bg-cover bg-center bg-no-repeat [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]"></div>
+                    </div>
+                    <div class="w-1 bg-stone-300 animation-bar mt-2 blogsite-bar" />
+                </div>
+                <div class="w-full blogsite flex flex-col gap-2">
+                    <slot />
+                </div>
+            </div>
+        </div>
+    </div>
+</Layout>

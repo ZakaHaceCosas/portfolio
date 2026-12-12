@@ -16,7 +16,7 @@ interface Props {
 
 const { url, boxClass, boxIcon, labels, name, desc, location } = Astro.props;
 
-const className: string = `group bg-(--extraBg) [border:var(--cardStroke)]! rounded-xl animation ${boxClass}`;
+const className: string = `group bg-stone-300 text-black border-2 border-stone-400 rounded-xl animation ${boxClass}`;
 const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
 ---
 
@@ -24,7 +24,7 @@ const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
     <div class={className}>
         <div class="flex flex-row items-end gap-2">
             {boxIcon && boxIcon.type === "svg" ? (
-                <div class="w-14 h-14 flex items-center justify-center bg-zinc-500/10 rounded-tl-xl rounded-br-xl">
+                <div class="w-14 h-14 flex items-center justify-center bg-stone-500/10 rounded-tl-xl rounded-br-xl">
                     <Icon name={boxIcon.name} width={38} height={38} />
                 </div>
             ) : (
@@ -42,7 +42,7 @@ const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
             )}
             <div class="flex flex-col gap-0">
                 <h2 class="text-2xl m-0 leading-[100%]!">{name}</h2>
-                <p class="text-sm text-zinc-800">{location}</p>
+                <p class="text-sm">{location}</p>
             </div>
         </div>
         <div class="p-2">
@@ -50,7 +50,7 @@ const imageUrl: string = `https://me.zhc.es/assets/${boxIcon?.name}.webp`;
             {labels && (
                 <div class="flex flex-row gap-1">
                     {(labels as string[]).map((label) => (
-                        <div class="text-sm text-gray-800 rounded-md px-2 py-1 w-fit bg-(--extraBg) font-light">
+                        <div class="text-sm text-stone-800 rounded-md px-2 py-1 w-fit bg-stone-200/50 font-light">
                             {label}
                         </div>
                     ))}
